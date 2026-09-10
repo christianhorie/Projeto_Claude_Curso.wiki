@@ -57,7 +57,7 @@ O `index.html` tem uma constante embutida que **não** é segredo:
 | `SUPABASE.tabela` | `suporte_mensagens` | público |
 
 (`index.html:2225`). A chave secreta (`sb_secret_…`) **nunca** entra no HTML —
-ver [Segurança](Operacao-Seguranca#supabase).
+ver [Segurança](Operacao-Seguranca#achado--chave-supabase-publishable-exposta).
 
 ## Arquivos correlatos no repositório
 

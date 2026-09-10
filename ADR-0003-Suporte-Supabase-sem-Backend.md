@@ -36,7 +36,7 @@ mais uma policy só de `INSERT`. Sem `SELECT/UPDATE/DELETE` para `anon`. `id` e
   Se virar problema, a saída é Turnstile/captcha ou Edge Function com rate limit
   — **nunca** trocar por uma chave secreta no front-end.
 - A tabela guarda PII (nome, e-mail) — tratar conforme a LGPD. Ver
-  [Segurança](Operacao-Seguranca#supabase).
+  [Segurança](Operacao-Seguranca#achado--chave-supabase-publishable-exposta).
 
 ## Nota de veracidade
 

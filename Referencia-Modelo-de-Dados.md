@@ -70,7 +70,7 @@ Antártica excluída via `SKIP_GEO` (`index.html:1327`). Rings que cruzam o
 antimeridiano (Rússia, Fiji) são quebrados em sub-caminhos em `GEOPATH`
 (`index.html:1350`) — remover isso reintroduz faixas horizontais no mapa.
 
-## CSV de exportação {#csv-de-exportação}
+## CSV de exportação
 
 `exportCSV()` (`index.html:2184`) grava a seleção ativa com cabeçalho canônico
 de 9 colunas (`index.html:2186`), BOM UTF-8 e CRLF:

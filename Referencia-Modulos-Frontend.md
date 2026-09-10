@@ -64,8 +64,8 @@ do script inline (não em `window`), exceto `window.NITRO_GEO` e
 
 ## Render — seções 7 a 15
 
-| Função | Alvo | Fonte |
-| --- | --- | --- |
+| Função | Alvo (com a linha em `index.html`) |
+| --- | --- |
 | `renderKPIs(rows, st)` | Cartões de KPI + hero (`1539`). |
 | `countUp(node, to, dec)` | Anima número; escreve o final primeiro (`1526`). |
 | `drawHeroSpark(st)` | Sparkline do hero (`1567`). |

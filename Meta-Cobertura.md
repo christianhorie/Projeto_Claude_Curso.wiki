@@ -22,7 +22,7 @@ Mapa de cada arquivo-fonte relevante para o(s) documento(s) que o cobrem.
 | [`.gitignore`](https://github.com/christianhorie/Projeto_Claude_Curso/blob/master/.gitignore) | [fluxo-de-trabalho](Contribuicao-Fluxo-de-Trabalho), [execucao-e-deploy](Operacao-Execucao-e-Deploy) | Alta |
 | `.claude/skills/*` | [fluxo-de-trabalho](Contribuicao-Fluxo-de-Trabalho) | Média |
 | [`CLAUDE.md`](https://github.com/christianhorie/Projeto_Claude_Curso/blob/master/CLAUDE.md) | Todos (fonte de convenções) | Alta |
-| `README.md` | [README docs](Home) | Alta |
+| [`README.md`](https://github.com/christianhorie/Projeto_Claude_Curso/blob/master/README.md) | [README docs](Home) | Alta |
 | `Jornal/` | — | Não coberto (vazia) |
 | `Referencias/` | Citada como vazia | Não aplicável |
 

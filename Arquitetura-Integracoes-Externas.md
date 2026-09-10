@@ -12,7 +12,7 @@ passam pelo proxy `server.js`; a de suporte fala direto com o Supabase.
 | Supabase (suporte) | browser → Supabase REST (direto) | Não (publishable) | `index.html:2285` |
 | Google Fonts | browser → CDN (fonte Poppins) | Não | `index.html:9` |
 
-## Chat Gemini {#chat-gemini}
+## Chat Gemini
 
 ### Contrato
 
@@ -68,7 +68,7 @@ apenas os 125 maiores + 125 menores por métrica, omitindo o miolo
 chars, `contexto` ≤ 60000 chars (`server.js:300`–`server.js:301`), e o body
 inteiro ≤ 256 KB (`server.js:63`).
 
-## Clima OpenWeatherMap {#clima}
+## Clima OpenWeatherMap
 
 `GET /api/weather` aceita `cidade` **ou** `lat`+`lon` (`server.js:284`). Com
 `cidade`, o servidor geocodifica primeiro via `/geo/1.0/direct`
@@ -85,7 +85,7 @@ pessoal (`index.html:2438`).
 > transforma o status em 502 para não expor detalhe de credencial ao cliente
 > (`server.js:187`).
 
-## Suporte Supabase {#suporte-supabase}
+## Suporte Supabase
 
 > **Divergência de documentação registrada.** `CLAUDE.md` afirma que o suporte
 > grava "via `POST /api/suporte` no `server.js` (§5)", e `README.md` afirma que
@@ -104,7 +104,7 @@ Este é o único ponto que fala com a rede sem proxy, por requisito: precisa
 funcionar por `file://` e na versão hospedada, sem backend
 (`index.html:2214`). A proteção é a **RLS** do Postgres (só `INSERT` nas quatro
 colunas, sem `SELECT/UPDATE/DELETE` para `anon`), não a chave. Ver
-[Segurança](Operacao-Seguranca#supabase) e
+[Segurança](Operacao-Seguranca#achado--chave-supabase-publishable-exposta) e
 [ADR-0003](ADR-0003-Suporte-Supabase-sem-Backend).
 
 ### Validação espelhada

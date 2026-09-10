@@ -43,7 +43,7 @@ flowchart LR
 | Path traversal nos estáticos | Barreira em `serveStatic` | — |
 | XSS via conteúdo importado | `esc()` em toda saída de texto (`index.html:1070`) | Revisar novos `innerHTML`. |
 
-## Achado — chave Supabase publishable exposta {#supabase}
+## Achado — chave Supabase publishable exposta
 
 Há uma chave em `index.html:2225`:
 
